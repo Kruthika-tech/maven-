@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.AppTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-18T12:20:23.864Z" hostname="aiet-ThinkCentre-M70t-Gen-3" time="0.004">
+  <properties/>
+  <testcase name="testadd" classname="com.example.AppTest" time="0.004"/>
+  <system-out><![CDATA[Running : 2+35
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
